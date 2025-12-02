@@ -1,2 +1,2 @@
-# inception-
-Docker project, production-like infrastructure using containers that work together seamlessly.
+duplicate repo, 
+to be deleted 
